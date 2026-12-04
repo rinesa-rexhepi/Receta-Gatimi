@@ -38,4 +38,80 @@ button {
 
 button:hover {
     background-color: #ca6f1e;
-}|
+}
+input[tybe="checkbox"] {
+    width: 16px;
+    height: 16px;
+    padding: 0;
+    margin: 5px;
+}
+input[tybe="email"],
+input[tybe="password"] {
+    width: 220px;
+    height: 20px;
+    padding: 10px;
+    box-sizing: content-box;
+}
+form > label {
+    display: inline-block;
+    width: 110px;
+    text-align: left;
+}
+input[tybe="email"],
+input[tybe="password"] {
+    width: 220px;
+    box-sizing: border-box;
+}
+form > label {
+    display: block;
+    text-align: left;
+    margin-top: 12px;
+}
+
+form > input[type="email"],
+form > input[type="password"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form > label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    white-space: nowrap;
+    margin-top: 10px;
+}
+form {
+    width: 350px;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+
+form > label {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-top: 12px;
+}
+
+form > input[type="email"],
+form > input[type="password"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form > label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    width: 100%;
+}
+input[type="text"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}

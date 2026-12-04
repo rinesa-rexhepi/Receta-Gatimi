@@ -12,18 +12,33 @@
     <form>
         <label for="email">Email:</label>
         <input type="email" id="email" required>
-        <br><br>
+        
 
         <label for="password">FjaleKalimi:</label>
          <input type="password" id="password" required>
+         <label>
+            <input type="checkbox" id="shfaq"> Shfaq FjaleKalimin
+         </label>
           
-        <br><br>
+        
          <button type="submit">Kyçu</button>
          </form>
          <p>Nuk ke llogari?
             <a
     href="register.html">Regjistrohu</a>
            </p>
+    <script>
+    const shfaq = document.getElementById("shfaq");
+    const password = document.getElementById("password");
+
+    shfaq.addEventListener("change", function() {
+        if (shfaq.checked) {
+            password.type = "text";
+        } else {
+            password.type = "password";
+        }
+    });
+</script>
     
     </body>
     </html>
